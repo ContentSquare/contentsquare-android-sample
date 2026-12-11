@@ -48,8 +48,8 @@ kotlin {
 }
 
 dependencies {
-    implementation("com.contentsquare.android:sdk:1.13.0")
-    implementation("com.contentsquare.android:sdk-compose:1.13.0")
+    implementation("com.contentsquare.android:sdk:1.14.0")
+    implementation("com.contentsquare.android:sdk-compose:1.14.0")
 
     implementation("androidx.core:core-ktx:1.17.0")
     implementation("androidx.appcompat:appcompat:1.7.1")
