@@ -15,9 +15,9 @@ pluginManagement {
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
-        maven(url ="https://maven.contentsquare.com")
         google()
         mavenCentral()
+        maven(url ="https://maven.contentsquare.com")
     }
 }
 
